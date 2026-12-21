@@ -1,0 +1,28 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build and packaging
+/build/
+/dist/
+*.egg-info/
+
+# Tests and code quality
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+!.env.template
+
+# IDE and macOS
+.idea/
+.DS_Store

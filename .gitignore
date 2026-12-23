@@ -26,3 +26,7 @@ htmlcov/
 # IDE and macOS
 .idea/
 .DS_Store
+
+# Gateway runtime and local configuration
+/data/
+/gateway.local.yaml
